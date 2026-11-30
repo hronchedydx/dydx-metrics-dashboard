@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-11-23T18:55:53.946893+00:00",
+  "generated_at": "2026-11-30T19:54:07.989363+00:00",
   "weeks": [
-    "2025-12-01",
     "2025-12-08",
     "2025-12-15",
     "2025-12-22",
@@ -52,11 +51,11 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
   ],
   "series": {
     "total_dex_volume_bn": [
-      275.83,
       254.51,
       234.11,
       166.42,
@@ -107,10 +106,10 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "dydx_volume_bn": [
-      2.7,
       3.67,
       2.51,
       1.85,
@@ -161,10 +160,10 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "other_dex_volume_bn": [
-      273.13,
       250.84,
       231.6,
       164.57,
@@ -215,10 +214,10 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "market_share_pct": [
-      0.98,
       1.44,
       1.07,
       1.11,
@@ -269,10 +268,10 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "gross_fees_usd": [
-      0.13926,
       0.193532,
       0.131854,
       0.133127,
@@ -323,10 +322,10 @@
       0.066413,
       0.081381,
       0.0518,
-      0.009751
+      0.069628,
+      0.001245
     ],
     "net_fees_usd": [
-      0.093964,
       0.133482,
       0.096536,
       0.085498,
@@ -377,10 +376,10 @@
       0.052851,
       0.061388,
       0.036408,
-      0.006774
+      0.048253,
+      0.000986
     ],
     "token_holders": [
-      93420,
       93584,
       93634,
       93690,
@@ -431,10 +430,10 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "staked_dydx_m": [
-      233.486869,
       232.124568,
       234.718547,
       227.068413,
@@ -485,10 +484,10 @@
       304.761366,
       304.320061,
       316.748427,
-      316.759436
+      317.770142,
+      317.734889
     ],
     "active_stakers": [
-      33775,
       33776,
       33787,
       33732,
@@ -539,25 +538,26 @@
       null,
       null,
       null,
+      null,
       null
     ]
   },
   "kpi": {
-    "week": "2026-11-16",
+    "week": "2026-11-23",
     "dydx_volume_bn": null,
     "dydx_volume_wow_pct": null,
     "total_dex_volume_bn": null,
     "total_dex_wow_pct": null,
     "market_share_pct": null,
     "market_share_wow_pp": null,
-    "gross_fees_usd": 0.0518,
-    "gross_fees_wow_pct": -36.35,
-    "net_fees_usd": 0.036408,
-    "net_fees_wow_pct": -40.69,
+    "gross_fees_usd": 0.069628,
+    "gross_fees_wow_pct": 34.42,
+    "net_fees_usd": 0.048253,
+    "net_fees_wow_pct": 32.53,
     "token_holders": null,
     "token_holders_wow_pct": null,
-    "staked_dydx_m": 316.748427,
-    "staked_dydx_wow_pct": 4.08,
+    "staked_dydx_m": 317.770142,
+    "staked_dydx_wow_pct": 0.32,
     "active_stakers": null,
     "active_stakers_wow_pct": null
   }
